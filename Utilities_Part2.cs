@@ -7,11 +7,16 @@ internal partial struct Utilities
 {
     public static bool IsHex(string input)
     {
-        return new Regex(@"^[0-9a-fA-F]+$").IsMatch(input);
+        return MyRegex2.IsMatch(input);
     }
 
     public static bool IsGuid(string input)
     {
-        return new Regex(@"^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$").IsMatch(input);
+        return MyRegex3.IsMatch(input);
     }
+
+    [GeneratedRegex(@"^[0-9a-fA-F]+$")]
+    private static partial Regex MyRegex2 { get; }
+    [GeneratedRegex(@"^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$")]
+    private static partial Regex MyRegex3 { get; }
 }

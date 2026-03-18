@@ -7,11 +7,16 @@ internal partial class ServiceA
 {
     public static bool Check(string input)
     {
-        return new Regex("^[a-z]+$").IsMatch(input);
+        return MyRegex.IsMatch(input);
     }
 
     public static string Extract(string input)
     {
-        return new Regex(@"\d+").Match(input).Value;
+        return MyRegex1.Match(input).Value;
     }
+
+    [GeneratedRegex("^[a-z]+$")]
+    private static partial Regex MyRegex { get; }
+    [GeneratedRegex(@"\d+")]
+    private static partial Regex MyRegex1 { get; }
 }

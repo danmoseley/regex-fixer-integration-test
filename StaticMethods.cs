@@ -7,11 +7,16 @@ internal partial class StaticMethodUser
 {
     public static bool CheckStatic1(string input)
     {
-        return Regex.IsMatch(input, @"^yes|no$");
+        return MyRegex.IsMatch(input);
     }
 
     public static string ReplaceStatic(string input)
     {
-        return Regex.Replace(input, @"\d", "#");
+        return MyRegex1.Replace(input, "#");
     }
+
+    [GeneratedRegex(@"^yes|no$")]
+    private static partial Regex MyRegex { get; }
+    [GeneratedRegex(@"\d")]
+    private static partial Regex MyRegex1 { get; }
 }

@@ -7,11 +7,16 @@ internal partial class ServiceA
 {
     public static string[] Split(string input)
     {
-        return new Regex("[,;]+").Split(input);
+        return MyRegex2.Split(input);
     }
 
     public static string Normalize(string input)
     {
-        return new Regex(@"\s+").Replace(input, " ");
+        return MyRegex3.Replace(input, " ");
     }
+
+    [GeneratedRegex("[,;]+")]
+    private static partial Regex MyRegex2 { get; }
+    [GeneratedRegex(@"\s+")]
+    private static partial Regex MyRegex3 { get; }
 }

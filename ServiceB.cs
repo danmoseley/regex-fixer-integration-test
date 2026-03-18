@@ -7,21 +7,31 @@ internal partial class ServiceB
 {
     public static bool Validate(string input)
     {
-        return new Regex(@"^[A-Z][a-z]+$").IsMatch(input);
+        return MyRegex.IsMatch(input);
     }
 
     public static string Replace(string input)
     {
-        return new Regex(@"[^\w]").Replace(input, "_");
+        return MyRegex1.Replace(input, "_");
     }
 
     public static bool IsUrl(string input)
     {
-        return new Regex(@"^https?://[\w./%-]+$").IsMatch(input);
+        return MyRegex2.IsMatch(input);
     }
 
     public static string[] Tokenize(string input)
     {
-        return new Regex(@"\W+").Split(input);
+        return MyRegex3.Split(input);
     }
+
+    [GeneratedRegex(@"^https?://[\w./%-]+$")]
+    private static partial Regex MyRegex2 { get; }
+
+    [GeneratedRegex(@"^[A-Z][a-z]+$")]
+    private static partial Regex MyRegex { get; }
+    [GeneratedRegex(@"[^\w]")]
+    private static partial Regex MyRegex1 { get; }
+    [GeneratedRegex(@"\W+")]
+    private static partial Regex MyRegex3 { get; }
 }

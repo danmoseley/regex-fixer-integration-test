@@ -7,14 +7,20 @@ internal partial class Outer
 {
     public static bool RunOuter(string input)
     {
-        return new Regex(@"^outer\d+$").IsMatch(input);
+        return MyRegex.IsMatch(input);
     }
 
     internal partial class Inner
     {
         public static bool RunInner(string input)
         {
-            return new Regex(@"^inner\d+$").IsMatch(input);
+            return MyRegex.IsMatch(input);
         }
+
+        [GeneratedRegex(@"^inner\d+$")]
+        private static partial Regex MyRegex { get; }
     }
+
+    [GeneratedRegex(@"^outer\d+$")]
+    private static partial Regex MyRegex { get; }
 }

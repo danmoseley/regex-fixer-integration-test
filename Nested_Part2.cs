@@ -7,14 +7,20 @@ internal partial class Outer
 {
     public static string CleanOuter(string input)
     {
-        return new Regex(@"\s+").Replace(input, "-");
+        return MyRegex1.Replace(input, "-");
     }
 
     internal partial class Inner
     {
         public static string CleanInner(string input)
         {
-            return new Regex(@"[^a-z]").Replace(input, "");
+            return MyRegex1.Replace(input, "");
         }
+
+        [GeneratedRegex(@"[^a-z]")]
+        private static partial Regex MyRegex1 { get; }
     }
+
+    [GeneratedRegex(@"\s+")]
+    private static partial Regex MyRegex1 { get; }
 }

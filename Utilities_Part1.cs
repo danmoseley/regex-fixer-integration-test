@@ -7,11 +7,16 @@ internal partial struct Utilities
 {
     public static bool IsDigits(string input)
     {
-        return new Regex(@"^\d+$").IsMatch(input);
+        return MyRegex.IsMatch(input);
     }
 
     public static bool IsAlpha(string input)
     {
-        return new Regex(@"^[a-zA-Z]+$").IsMatch(input);
+        return MyRegex1.IsMatch(input);
     }
+
+    [GeneratedRegex(@"^\d+$")]
+    private static partial Regex MyRegex { get; }
+    [GeneratedRegex(@"^[a-zA-Z]+$")]
+    private static partial Regex MyRegex1 { get; }
 }

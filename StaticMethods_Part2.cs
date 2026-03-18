@@ -7,11 +7,16 @@ internal partial class StaticMethodUser
 {
     public static string[] SplitStatic(string input)
     {
-        return Regex.Split(input, @"[,;]");
+        return MyRegex2.Split(input);
     }
 
     public static int CountStatic(string input)
     {
-        return Regex.Matches(input, @"\w+").Count;
+        return MyRegex3.Matches(input).Count;
     }
+
+    [GeneratedRegex(@"[,;]")]
+    private static partial Regex MyRegex2 { get; }
+    [GeneratedRegex(@"\w+")]
+    private static partial Regex MyRegex3 { get; }
 }
