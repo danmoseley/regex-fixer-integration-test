@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>regex_fixer_integration_test</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Use locally-built analyzer (wins conflict resolution over SDK-bundled copy) -->
+    <Analyzer Include="C:\git\runtime-fix77409\artifacts\bin\System.Text.RegularExpressions.Generator\Debug\netstandard2.0\System.Text.RegularExpressions.Generator.dll" />
+  </ItemGroup>
+
+</Project>
