@@ -17,6 +17,7 @@ internal partial struct Utilities
 
     [GeneratedRegex(@"^\d+$")]
     private static partial Regex MyRegex { get; }
+
     [GeneratedRegex(@"^[a-zA-Z]+$")]
     private static partial Regex MyRegex1 { get; }
 }

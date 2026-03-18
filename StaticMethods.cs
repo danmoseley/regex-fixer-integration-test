@@ -17,6 +17,7 @@ internal partial class StaticMethodUser
 
     [GeneratedRegex(@"^yes|no$")]
     private static partial Regex MyRegex { get; }
+
     [GeneratedRegex(@"\d")]
     private static partial Regex MyRegex1 { get; }
 }

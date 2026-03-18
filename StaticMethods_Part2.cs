@@ -17,6 +17,7 @@ internal partial class StaticMethodUser
 
     [GeneratedRegex(@"[,;]")]
     private static partial Regex MyRegex2 { get; }
+
     [GeneratedRegex(@"\w+")]
     private static partial Regex MyRegex3 { get; }
 }

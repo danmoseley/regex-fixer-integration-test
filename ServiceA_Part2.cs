@@ -17,6 +17,7 @@ internal partial class ServiceA
 
     [GeneratedRegex("[,;]+")]
     private static partial Regex MyRegex2 { get; }
+
     [GeneratedRegex(@"\s+")]
     private static partial Regex MyRegex3 { get; }
 }

@@ -30,8 +30,10 @@ internal partial class ServiceB
 
     [GeneratedRegex(@"^[A-Z][a-z]+$")]
     private static partial Regex MyRegex { get; }
+
     [GeneratedRegex(@"[^\w]")]
     private static partial Regex MyRegex1 { get; }
+
     [GeneratedRegex(@"\W+")]
     private static partial Regex MyRegex3 { get; }
 }

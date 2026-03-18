@@ -26,6 +26,7 @@ internal partial class MixedFixable
 
     [GeneratedRegex("aaa")]
     private static partial Regex MyRegex { get; }
+
     [GeneratedRegex("eee")]
     private static partial Regex MyRegex2 { get; }
 }

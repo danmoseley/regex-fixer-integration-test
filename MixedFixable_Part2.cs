@@ -16,6 +16,7 @@ internal partial class MixedFixable
 
     [GeneratedRegex("fff")]
     private static partial Regex MyRegex3 { get; }
+
     [GeneratedRegex("ggg")]
     private static partial Regex MyRegex4 { get; }
 }

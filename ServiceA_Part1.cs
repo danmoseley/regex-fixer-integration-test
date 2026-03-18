@@ -17,6 +17,7 @@ internal partial class ServiceA
 
     [GeneratedRegex("^[a-z]+$")]
     private static partial Regex MyRegex { get; }
+
     [GeneratedRegex(@"\d+")]
     private static partial Regex MyRegex1 { get; }
 }

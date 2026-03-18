@@ -17,6 +17,7 @@ internal partial struct Utilities
 
     [GeneratedRegex(@"^[0-9a-fA-F]+$")]
     private static partial Regex MyRegex2 { get; }
+
     [GeneratedRegex(@"^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$")]
     private static partial Regex MyRegex3 { get; }
 }

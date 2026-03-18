@@ -25,6 +25,7 @@ internal partial class ServiceA
 
     [GeneratedRegex(@"^[\w.+-]+@[\w-]+\.[\w.]+$")]
     private static partial Regex MyRegex4 { get; }
+
     [GeneratedRegex(@"\b\w+\b")]
     private static partial Regex MyRegex5 { get; }
 }
